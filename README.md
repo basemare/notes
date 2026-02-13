@@ -8,9 +8,9 @@ Osobní poznámky. Každá poznámka je Markdown soubor podle [šablony](templat
 notes/
 ├── template.md          # Šablona pro nové poznámky
 ├── README.md
-└── YYYY-MM-DD-nazev.md  # Jednotlivé poznámky
+└── YYYY-MM-DD_nazev.md  # Jednotlivé poznámky
 ```
 
 ## Nová poznámka
 
-Zkopíruj `template.md` → `YYYY-MM-DD-nazev.md` a vyplň.
+Zkopíruj `template.md` → `YYYY-MM-DD_nazev.md` a vyplň.
